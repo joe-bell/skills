@@ -5,8 +5,8 @@ metadata:
   source: hand-maintained by Joe Bell; derived from the public Letterboxd RSS feed
   reviewed: "2026-09-22 against four live letterboxd.com RSS feeds"
   upstream: "https://github.com/joe-bell/skills/tree/main/skills/letterboxd-diary"
-  version: "2026-09-22.9"
-allowed-tools: Bash(curl -sSf https://letterboxd.com/:*) WebFetch(domain:letterboxd.com)
+  version: "2026-12-11.1"
+allowed-tools: WebFetch(domain:letterboxd.com)
 ---
 
 # Letterboxd diary
@@ -175,16 +175,14 @@ diary is empty rather than reporting an error.
 
 ### Pre-approved calls
 
-`allowed-tools` pre-approves exactly two things and nothing wider: curl against
-`https://letterboxd.com/`, and fetching that one domain.
+`allowed-tools` pre-approves one thing and nothing wider: fetching
+`letterboxd.com` (rung 2).
 
-- Use the flags as written. The entry is a literal command prefix, so a
-  different flag order is a different command and won't match.
+- The curl rung is deliberately not pre-approved, so expect the host's normal
+  permission prompt before it runs. A pre-approved command prefix would also
+  cover any extra arguments appended after the URL.
 - `-f` makes curl exit non-zero on a 404 rather than handing back an error page
   to parse.
-- Some hosts split `allowed-tools` on spaces, which would break the curl entry.
-  If it isn't honoured, that's why — the skill still works, it just asks for
-  permission first.
 - Rung 4 of the ladder is deliberately not listed. Browser tools are named
   differently on every host, so pre-approving one would be a guess; expect a
   permission prompt there.

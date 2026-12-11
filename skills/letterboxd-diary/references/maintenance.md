@@ -20,8 +20,11 @@
 - Letterboxd publishes no schema for this feed, so every parsing rule is
   observed. Give each one a `Source:` tail naming the feed and the date it was
   seen, and record it in [sources.md](sources.md).
-- If the documented curl flags change, change the `allowed-tools` entry in the
-  frontmatter to match — it is a literal command prefix, not a pattern.
+- Do not pre-approve curl in `allowed-tools`. A `Bash(...:*)` entry is a
+  prefix rule, so it would also pre-approve any extra arguments appended to
+  the command — an output file, an upload, a second URL — if text from a feed
+  or a username ever steered them in. The curl rung still works; the host just
+  asks before running it. Pre-approve only `WebFetch(domain:letterboxd.com)`.
 - A host that blocks one retrieval route is a durable finding: record which
   rung of the ladder failed, how it failed, and what reached the feed instead.
   Attribute it to the session that saw it rather than to the host's
