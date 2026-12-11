@@ -5,8 +5,8 @@ metadata:
   source: hand-maintained by Joe Bell; derived from the public Letterboxd RSS feed
   reviewed: "2026-09-22 against four live letterboxd.com RSS feeds"
   upstream: "https://github.com/joe-bell/skills/tree/main/skills/letterboxd-diary"
-  version: "2026-09-22.9"
-allowed-tools: Bash(curl -sSf https://letterboxd.com/:*) WebFetch(domain:letterboxd.com)
+  version: "2026-12-11.1"
+allowed-tools: WebFetch(domain:letterboxd.com)
 ---
 
 # Letterboxd diary
