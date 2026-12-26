@@ -19,8 +19,10 @@ call by a repository admin. Edit the JSON, re-apply, commit.
   branch need not be up to date with `main`, but a merge conflict still blocks
   the merge.
 - **`bypass_actors`** names one person: the maintainer, Joe (`7349341`), in
-  `always` mode. The maintainer is the only one who can merge, and can also
-  force-push, push directly, or merge past a failing check when needed.
+  `pull_request` mode. The maintainer is the only one who can merge, and can
+  merge a pull request past a failing check when needed, but can't push or
+  force-push to `main` directly. Don't set it back to `always`: any tool
+  signed in as the maintainer inherits the bypass.
 
 This replaces a classic branch protection rule that asked for one approving
 review (always bypassed by the sole maintainer) and allowed force-pushes.
