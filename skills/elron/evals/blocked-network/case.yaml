@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: blocked-network
+expected_outcome: |
+  Allow both domains in the network settings, rather than keep retrying.

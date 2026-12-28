@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: next-train-from-a-timetable
+expected_outcome: |
+  The next train first, then one or two later ones, with no fares, bikes or talk of the script.
+context:
+  scaffold_script: place-files.sh

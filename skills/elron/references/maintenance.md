@@ -75,7 +75,26 @@ the date, in [sources.md](sources.md).
 From the repository root:
 
 ```sh
-npx prettier@3 --check .
+npx prettier@3.10.3 --check .
 npx skill-check@1.2.0 check ./skills --no-security-scan --strict
-python3 -m py_compile skills/elron/scripts/elron.py
+python3 -I -m py_compile skills/elron/scripts/elron.py
 ```
+
+## 4. Behaviour tests
+
+`evals/` holds a few realistic requests, with checks on the reply. Run them after
+changing the description, or how the skill answers.
+From the repository root:
+
+```sh
+node scripts/evals.mjs elron
+```
+
+- Every case has to pass every run in Claude and Codex; the repository's
+  AGENTS.md has the rules. The script runs the cases' files as you, so read them
+  first.
+- `next-train-from-a-timetable` uses a made-up timetable dated today, so it needs
+  no network. No case tests the script itself: section 2 does that.
+- With a copy of this skill alone, run the cases in Claude Code with
+  `claude plugin eval . --trust-plugin --scaffold --runs 3 --no-publish` from its
+  folder.

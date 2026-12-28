@@ -5,7 +5,7 @@ metadata:
   source: hand-maintained by Joe Bell; derived from the public Letterboxd RSS feed
   reviewed: "2026-09-22 against four live letterboxd.com RSS feeds"
   upstream: "https://github.com/joe-bell/skills/tree/main/skills/letterboxd-diary"
-  version: "2026-12-11.1"
+  version: "2026-12-28.1"
 allowed-tools: WebFetch(domain:letterboxd.com)
 ---
 
@@ -211,6 +211,11 @@ observed 2026-09-22.
 - `tmdb:movieId`, `<pubDate>`, `<guid>`, `<dc:creator>`
 - `<description>` — poster image plus review text or "Watched on …"
 
+A review is part of the default answer, so **always read `<guid>` and
+`<description>` along with the title, year, link and rating**. A script that
+pulls out only those four hides that a review exists. Section 6 says how to tell
+a review from a plain entry.
+
 Skip items without `letterboxd:filmTitle` (these are lists, not diary entries).
 
 ## 4. Selecting items
@@ -285,6 +290,8 @@ One bullet per film:
 
 ```
 - [Title](link) (Year) ★★★★
+- [Reviewed title](link) (Year) ★★★★
+  - Review text.
 ```
 
 - Only the title is linked; the year sits in plain parentheses after it.
@@ -300,6 +307,10 @@ The films are the whole answer. Unless the request asked for more, add no
 preamble, no closing line, no headers, and no sub-bullets beyond a review — and
 no commentary around the output either. Watched date, rewatch, rating, likes and
 counts are details: silence about them is correct, not incomplete.
+
+So in the default shapes above, the reply starts with the first film's `[` or
+`- [`. A sentence before it, such as one saying where the feed came from or how
+the films are sorted, is a preamble too.
 
 Three things override this, because they change what the answer means rather
 than decorate it: the truncation line in section 4, saying the diary is empty
