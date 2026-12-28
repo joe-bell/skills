@@ -79,16 +79,19 @@ provisional.
 
 `evals/` holds a few realistic requests, with checks on the reply. Run them after
 changing the description, the advice on Safari's bars, or the verification rule.
-With Claude Code, from this skill's folder:
+From the repository root:
 
 ```sh
-claude plugin eval . --trust-plugin --scaffold --runs 3 --no-publish
+node scripts/evals.mjs apple-web-app
 ```
 
-- `--trust-plugin` and `--scaffold` run the files as you, so read them first.
+- Every case has to pass every run in Claude and Codex; the repository's
+  AGENTS.md has the rules. The script runs the cases' files as you, so read them
+  first.
 - The cases check advice, not how a page looks. They don't replace a device test.
-- The cases are plain Markdown and YAML, so another agent can be given each
-  `prompt.md` and checked against `graders/` by hand.
+- With a copy of this skill alone, run the cases in Claude Code with
+  `claude plugin eval . --trust-plugin --scaffold --runs 3 --no-publish` from its
+  folder.
 
 ## 7. Don't
 

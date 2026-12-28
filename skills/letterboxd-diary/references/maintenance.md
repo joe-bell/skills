@@ -71,17 +71,20 @@ npx skill-check@1.2.0 check ./skills --no-security-scan --strict
 
 `evals/` holds a few realistic requests, run against a made-up feed, with checks
 on the reply. Run them after changing the description, selection, output format
-or reviews. With Claude Code, from this skill's folder:
+or reviews. From the repository root:
 
 ```sh
-claude plugin eval . --trust-plugin --scaffold --runs 3 --no-publish
+node scripts/evals.mjs letterboxd-diary
 ```
 
-- `--trust-plugin` and `--scaffold` run the files as you, so read them first.
+- Every case has to pass every run in Claude and Codex; the repository's
+  AGENTS.md has the rules. The script runs the cases' files as you, so read them
+  first.
 - `asks-for-username` gives no feed, so it tests that the skill loads by itself.
   Run it where no Letterboxd username is saved: with one, the skill rightly uses
   it instead of asking, and the case fails.
   The two format cases name the skill, because an agent handed the feed as a
   file may read it without opening the skill.
-- The cases are plain Markdown and YAML, so another agent can be given each
-  `prompt.md` and checked against `graders/` by hand.
+- With a copy of this skill alone, run the cases in Claude Code with
+  `claude plugin eval . --trust-plugin --scaffold --runs 3 --no-publish` from its
+  folder.

@@ -84,14 +84,17 @@ python3 -I -m py_compile skills/elron/scripts/elron.py
 
 `evals/` holds a few realistic requests, with checks on the reply. Run them after
 changing the description, or how the skill answers.
-With Claude Code, from this skill's folder:
+From the repository root:
 
 ```sh
-claude plugin eval . --trust-plugin --scaffold --runs 3 --no-publish
+node scripts/evals.mjs elron
 ```
 
-- `--trust-plugin` and `--scaffold` run the files as you, so read them first.
+- Every case has to pass every run in Claude and Codex; the repository's
+  AGENTS.md has the rules. The script runs the cases' files as you, so read them
+  first.
 - `next-train-from-a-timetable` uses a made-up timetable dated today, so it needs
   no network. No case tests the script itself: section 2 does that.
-- The cases are plain Markdown and YAML, so another agent can be given each
-  `prompt.md` and checked against `graders/` by hand.
+- With a copy of this skill alone, run the cases in Claude Code with
+  `claude plugin eval . --trust-plugin --scaffold --runs 3 --no-publish` from its
+  folder.

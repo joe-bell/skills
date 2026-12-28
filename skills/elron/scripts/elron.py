@@ -642,6 +642,8 @@ PLACES = [
     ("Riga", 24.11, 56.95),
 ]
 MAPLIBRE_JS = "https://cdnjs.cloudflare.com/ajax/libs/maplibre-gl/5.24.0/maplibre-gl.js"
+# SRI hash of dist/maplibre-gl.js in the npm package, which cdnjs mirrors. Change it with the version.
+MAPLIBRE_SRI = "sha512-rOFgoUgWaVi69JW1dzBu6PWF9xKW9rxYfY5u2SexFABHhWk0qUWkJoWNz4UuZRMvSXsNZG66+tU5B+HlwWF5kA=="
 NO_REQUESTS_CSP = "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'"
 # The few rules from maplibre-gl.css this page needs, inlined: sandboxes block outside stylesheets.
 MAPLIBRE_CSS = (
@@ -881,7 +883,7 @@ def write_map(trains, path, refresh=None, tiles=False):
     data = {"trains": points, "note": note, "bounds": bounds, "watch": refresh or 0}
     head = f'<meta http-equiv="refresh" content="{int(refresh)}">\n' if refresh else ""
     if tiles:
-        head += f'<script src="{MAPLIBRE_JS}"></script>\n'
+        head += f'<script src="{MAPLIBRE_JS}" integrity="{MAPLIBRE_SRI}" crossorigin="anonymous"></script>\n'
     else:
         head = f'<meta http-equiv="Content-Security-Policy" content="{NO_REQUESTS_CSP}">\n' + head
     parts = {

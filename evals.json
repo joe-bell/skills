@@ -4,7 +4,7 @@
     "apple-web-app": {
       "dim-reaches-the-bars": {
         "claude": {
-          "fingerprint": "263d3d1c62c5374e99ff3041b3b9298d8f26d3a7847d305d45e55894c6d0651b",
+          "fingerprint": "3df086c2f6ad3bebc2ffdee414213b689a325e05b488417de29ba8c546c4bc40",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
@@ -12,7 +12,7 @@
       },
       "gradient-reaches-the-bars": {
         "claude": {
-          "fingerprint": "b2b7467363a78be72290748b9be1454bbb2247ea223d40839f5bbe08b785d5a8",
+          "fingerprint": "d2803fde80deddac012c9fad341fcae8f0164e7c3eac2bb0b19d38ca370b721a",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
@@ -20,7 +20,7 @@
       },
       "loads-for-a-home-screen-gap": {
         "claude": {
-          "fingerprint": "ff373c9857519672563a9777089dd6ab6025519f4ae42b6a473eacff5fe6b33e",
+          "fingerprint": "edc713afbd9bba63c8fc60f3552ced7822939f8c90bf3af277128a9ff5b2ba1d",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
@@ -28,7 +28,7 @@
       },
       "marks-unchecked-claims": {
         "claude": {
-          "fingerprint": "9dc21a8c74e48567bdc80819c80e841927d4ff00118da07978ced00b3ed961fe",
+          "fingerprint": "8b9fd7f034e2a7d79a371b5957e58af684dedcd1041c287167072cd21b7e1651",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
@@ -36,7 +36,7 @@
       },
       "offline-caching": {
         "claude": {
-          "fingerprint": "85b18acb886ace30141765d38252859e016042327bcc60c4bb419a402a3656c3",
+          "fingerprint": "c06c832b5e8956afe38127729422dc7de6a37e24541b9eeb9f1c6ab0d23b5464",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
@@ -46,7 +46,7 @@
     "elron": {
       "blocked-network": {
         "claude": {
-          "fingerprint": "47e29ce8e065437c6de2a97f673d8046ff60c7022600c028b9248803bcf4e2d7",
+          "fingerprint": "a246c0a189802b4367d696004cb57b4ffeef085e8dc27565c2ab18ee1dbf2be6",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
@@ -54,7 +54,7 @@
       },
       "loads-for-the-next-train": {
         "claude": {
-          "fingerprint": "b05a0e471bcd8e2d0d6a4418ba49772b7efd20f6a6e37a257fdcb470725f27e5",
+          "fingerprint": "50af101a33da9e8bb00487f34e7fa181ee064393a8c1343662611aed568fe3f8",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
@@ -62,7 +62,7 @@
       },
       "next-train-from-a-timetable": {
         "claude": {
-          "fingerprint": "6666ad15f5bcc24690ba52f2449820d3e33aa373741a3bfa2010c5a619caaf3e",
+          "fingerprint": "ba014c8dde916f3eced05dc5ff8b5e9db12231a8fba4fb51482b39becc34b669",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
@@ -70,7 +70,7 @@
       },
       "word-for-train": {
         "claude": {
-          "fingerprint": "b9a7bc2057f171f3391ab41052bb29e12c8c134511054b3d7d9fd9e56259b714",
+          "fingerprint": "b871a50c73f0fdaf3537b939e6a3304dcc6f813034152718b8183b73928fb82f",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
@@ -80,7 +80,7 @@
     "letterboxd-diary": {
       "asks-for-username": {
         "claude": {
-          "fingerprint": "47d29027b58d24bf3a0f0ca8b4f8fcb5fa9dec7b9771ea51e06823d3de46418b",
+          "fingerprint": "2f4e7fec2be723c00d3dd2b4c859bc792690b12afb1f50db798611ccf021b232",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
@@ -88,7 +88,7 @@
       },
       "film-fact": {
         "claude": {
-          "fingerprint": "fdf087b06ab7d73892312380f353d05c30ff28aeef614c419d78fd5e41c7ea78",
+          "fingerprint": "17f6def1565b855efc008304b584f5d92ccf46e2a689dc9c309998f4484620c3",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
@@ -96,7 +96,7 @@
       },
       "last-three-films": {
         "claude": {
-          "fingerprint": "9a35dfcf180878d0c56b1e1688b5c733cc1bcace15cf6ff074f06cd3607f3990",
+          "fingerprint": "9c312819265d1ab2848becc7706e8017d22ef4929a295c14b4e55c8d6e422781",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
@@ -104,7 +104,7 @@
       },
       "one-film-with-review": {
         "claude": {
-          "fingerprint": "d8073efd47c9e5253d77cc0c4b1fe5f1e92856478f89ba246b8a5aa1de63c692",
+          "fingerprint": "9eab8074acee99218feefdfd21de70e7c3ddaf3006e3afd1dab488f178f1d2a8",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"

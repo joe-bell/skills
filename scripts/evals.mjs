@@ -11,9 +11,10 @@
 //   --all                also run the cases that already have a full pass
 //   --retry              run a failed case again although nothing has changed
 //
-// Claude Code has a runner built in. For Codex, set CODEX_EVALS to a program
-// that takes `<skill folder> --case <name> --runs <n> --json <file>`, runs the
-// case that many times and writes {"<name>": {"passed": n, "runs": n}}.
+// Claude Code has a runner built in and Codex doesn't. For Codex, set
+// CODEX_EVALS to a program that takes `<skill folder> --case <name> --runs <n>
+// --json <file>`, runs the case that many times and writes
+// {"<name>": {"passed": n, "runs": n}}.
 import { spawn } from "node:child_process";
 import { createHash } from "node:crypto";
 import {
@@ -77,7 +78,7 @@ async function skillFiles(dir) {
     .filter((entry) => !entry.isDirectory())
     .map((entry) => {
       const path = join(entry.parentPath, entry.name);
-      if (!entry.isFile()) throw new Error(`${path} is not a plain file`);
+      if (!entry.isFile()) throw new Error(`${path}: a skill can't hold links`);
       return relative(dir, path).split(sep).join("/");
     })
     .sort();

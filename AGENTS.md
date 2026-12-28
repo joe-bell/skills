@@ -36,8 +36,11 @@ that script explains its options and what it needs for Codex.
 - When a case fails, fix the skill, or the test if the test is wrong. Don't run
   it again hoping for a pass, loosen a check to get one, or edit `evals.json` by
   hand, except to delete the entry of a case you meant to remove.
-- If you can't run both apps, open the pull request anyway and say so. The
-  maintainer will run the rest.
+- Codex has no runner of its own for these cases, so running only Claude is fine
+  for a contributor. Open the pull request and say so: the check stays red until
+  the maintainer adds the Codex results.
+- Files that several cases share go directly in `evals/`, like
+  `letterboxd-diary`'s `feed.xml`. Every folder there has to be a case.
 
 Fix formatting with `npx prettier@3.10.3 --write .`. Code fences are left as
 written (`embeddedLanguageFormatting: off` in `.prettierrc`).
