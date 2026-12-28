@@ -63,7 +63,9 @@ Format: **Author — Title (date) — URL** — what this skill took from it.
   0.01° with Douglas–Peucker, and without rings under 0.003 square degrees.
   The layer has no lakes, so Lake Peipus draws as land.
 - **MapLibre GL JS 5.24.0 — https://maplibre.org** — the `--tiles` map, loaded
-  from cdnjs, with the few CSS rules it needs inlined.
+  from cdnjs, with the few CSS rules it needs inlined. The script tag carries
+  the hash of the npm package's `dist/maplibre-gl.js`, so a changed file is
+  refused and the page falls back to the plain map.
 - **OpenFreeMap — https://openfreemap.org (read 2026-10-02)** — the map's
   tiles, through its `liberty` style. No key or account and no stated usage
   limits; it asks for an OpenStreetMap and OpenMapTiles credit, which the
