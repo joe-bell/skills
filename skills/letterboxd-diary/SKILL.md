@@ -301,9 +301,9 @@ preamble, no closing line, no headers, and no sub-bullets beyond a review — an
 no commentary around the output either. Watched date, rewatch, rating, likes and
 counts are details: silence about them is correct, not incomplete.
 
-So the reply starts with the first film's `[` or `- [`. A sentence before it,
-such as one saying where the feed came from or how the films are sorted, is a
-preamble too.
+So in the default shapes above, the reply starts with the first film's `[` or
+`- [`. A sentence before it, such as one saying where the feed came from or how
+the films are sorted, is a preamble too.
 
 Three things override this, because they change what the answer means rather
 than decorate it: the truncation line in section 4, saying the diary is empty
