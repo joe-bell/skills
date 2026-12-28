@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:letterboxd="https://letterboxd.com">
+  <channel>
+    <title>Letterboxd - example-member</title>
+    <item>
+      <title>Example - Part Two, 2020 - ★★★★</title>
+      <link>https://letterboxd.com/example-member/film/example-part-two/</link>
+      <guid isPermaLink="false">letterboxd-review-1</guid>
+      <letterboxd:watchedDate>2026-08-02</letterboxd:watchedDate>
+      <letterboxd:rewatch>No</letterboxd:rewatch>
+      <letterboxd:filmTitle>Example - Part Two</letterboxd:filmTitle>
+      <letterboxd:filmYear>2020</letterboxd:filmYear>
+      <letterboxd:memberRating>4.0</letterboxd:memberRating>
+      <letterboxd:memberLike>No</letterboxd:memberLike>
+      <description><![CDATA[<p><img src="https://example.com/poster.jpg"/></p> <p><em>This review may contain spoilers.</em></p> <p>Better than the first one.</p>]]></description>
+    </item>
+    <item>
+      <title>Tony, 2026 - ★★★½</title>
+      <link>https://letterboxd.com/example-member/film/tony/</link>
+      <guid isPermaLink="false">letterboxd-watch-2</guid>
+      <letterboxd:watchedDate>2026-08-20</letterboxd:watchedDate>
+      <letterboxd:rewatch>No</letterboxd:rewatch>
+      <letterboxd:filmTitle>Tony</letterboxd:filmTitle>
+      <letterboxd:filmYear>2026</letterboxd:filmYear>
+      <letterboxd:memberRating>3.5</letterboxd:memberRating>
+      <letterboxd:memberLike>No</letterboxd:memberLike>
+      <description><![CDATA[<p><img src="https://example.com/poster.jpg"/></p> <p>Watched on Thursday August 20, 2026.</p>]]></description>
+    </item>
+    <item>
+      <title>Casablanca, 1942</title>
+      <link>https://letterboxd.com/example-member/film/casablanca/</link>
+      <guid isPermaLink="false">letterboxd-watch-3</guid>
+      <letterboxd:watchedDate>2026-08-24</letterboxd:watchedDate>
+      <letterboxd:rewatch>No</letterboxd:rewatch>
+      <letterboxd:filmTitle>Casablanca</letterboxd:filmTitle>
+      <letterboxd:filmYear>1942</letterboxd:filmYear>
+      <letterboxd:memberLike>No</letterboxd:memberLike>
+      <description><![CDATA[<p><img src="https://example.com/poster.jpg"/></p> <p>Watched on Monday August 24, 2026.</p>]]></description>
+    </item>
+    <item>
+      <title>Point Break, 1991 - ★★★★★</title>
+      <link>https://letterboxd.com/example-member/film/point-break/</link>
+      <guid isPermaLink="false">letterboxd-watch-4</guid>
+      <letterboxd:watchedDate>2026-08-10</letterboxd:watchedDate>
+      <letterboxd:rewatch>No</letterboxd:rewatch>
+      <letterboxd:filmTitle>Point Break</letterboxd:filmTitle>
+      <letterboxd:filmYear>1991</letterboxd:filmYear>
+      <letterboxd:memberRating>5.0</letterboxd:memberRating>
+      <letterboxd:memberLike>No</letterboxd:memberLike>
+      <description><![CDATA[<p><img src="https://example.com/poster.jpg"/></p> <p>Watched on Monday August 10, 2026.</p>]]></description>
+    </item>
+  </channel>
+</rss>

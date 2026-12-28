@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: one-film-with-review
+expected_outcome: |
+  One line for the film, no bullet, then the review without its spoiler notice.
+context:
+  scaffold_script: place-feed.sh

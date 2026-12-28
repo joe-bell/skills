@@ -58,6 +58,9 @@ written (`embeddedLanguageFormatting: off` in `.prettierrc`).
 - When present, a skill's `references/maintenance.md` is its procedure for
   amending the skill.
 - Bump `metadata.version` for every content change.
+- When a change affects how a skill loads or answers, add or update its cases in
+  `skills/<name>/evals/` and run them; `letterboxd-diary` shows the layout. They
+  call a model, so CI does not run them.
 - Pull requests from copies in other repositories are welcome. Keep each PR
   to one finding.
 

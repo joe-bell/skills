@@ -5,7 +5,7 @@ metadata:
   source: hand-maintained by Joe Bell; derived from the public Ridango API behind elron.ee and elron.ee's live map feed
   reviewed: "2026-10-03 against api.ridango.com and elron.ee/map_data.json"
   upstream: "https://github.com/joe-bell/skills/tree/main/skills/elron"
-  version: "2026-12-28"
+  version: "2026-12-28.1"
 ---
 
 # Elron
