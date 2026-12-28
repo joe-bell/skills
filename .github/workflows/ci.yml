@@ -31,5 +31,6 @@ jobs:
       - parallel:
           - run: npx --yes prettier@3.10.3 --check .
           - run: npx --yes skill-check@1.2.0 check ./skills --no-security-scan --strict
-          - run: node --test tests/apple-web-app-snippets.test.mjs
+          - run: node --test tests/*.test.mjs
+          - run: node scripts/evals.mjs --check
           - run: python3 -I -m py_compile skills/elron/scripts/elron.py

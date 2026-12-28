@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "skills": {
+    "apple-web-app": {
+      "dim-reaches-the-bars": {
+        "claude": {
+          "fingerprint": "263d3d1c62c5374e99ff3041b3b9298d8f26d3a7847d305d45e55894c6d0651b",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-28"
+        }
+      },
+      "gradient-reaches-the-bars": {
+        "claude": {
+          "fingerprint": "b2b7467363a78be72290748b9be1454bbb2247ea223d40839f5bbe08b785d5a8",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-28"
+        }
+      },
+      "loads-for-a-home-screen-gap": {
+        "claude": {
+          "fingerprint": "ff373c9857519672563a9777089dd6ab6025519f4ae42b6a473eacff5fe6b33e",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-28"
+        }
+      },
+      "marks-unchecked-claims": {
+        "claude": {
+          "fingerprint": "9dc21a8c74e48567bdc80819c80e841927d4ff00118da07978ced00b3ed961fe",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-28"
+        }
+      },
+      "offline-caching": {
+        "claude": {
+          "fingerprint": "85b18acb886ace30141765d38252859e016042327bcc60c4bb419a402a3656c3",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-28"
+        }
+      }
+    },
+    "elron": {
+      "blocked-network": {
+        "claude": {
+          "fingerprint": "47e29ce8e065437c6de2a97f673d8046ff60c7022600c028b9248803bcf4e2d7",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-28"
+        }
+      },
+      "loads-for-the-next-train": {
+        "claude": {
+          "fingerprint": "b05a0e471bcd8e2d0d6a4418ba49772b7efd20f6a6e37a257fdcb470725f27e5",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-28"
+        }
+      },
+      "next-train-from-a-timetable": {
+        "claude": {
+          "fingerprint": "6666ad15f5bcc24690ba52f2449820d3e33aa373741a3bfa2010c5a619caaf3e",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-28"
+        }
+      },
+      "word-for-train": {
+        "claude": {
+          "fingerprint": "b9a7bc2057f171f3391ab41052bb29e12c8c134511054b3d7d9fd9e56259b714",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-28"
+        }
+      }
+    },
+    "letterboxd-diary": {
+      "asks-for-username": {
+        "claude": {
+          "fingerprint": "47d29027b58d24bf3a0f0ca8b4f8fcb5fa9dec7b9771ea51e06823d3de46418b",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-28"
+        }
+      },
+      "film-fact": {
+        "claude": {
+          "fingerprint": "fdf087b06ab7d73892312380f353d05c30ff28aeef614c419d78fd5e41c7ea78",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-28"
+        }
+      },
+      "last-three-films": {
+        "claude": {
+          "fingerprint": "9a35dfcf180878d0c56b1e1688b5c733cc1bcace15cf6ff074f06cd3607f3990",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-28"
+        }
+      },
+      "one-film-with-review": {
+        "claude": {
+          "fingerprint": "d8073efd47c9e5253d77cc0c4b1fe5f1e92856478f89ba246b8a5aa1de63c692",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-28"
+        }
+      }
+    }
+  }
+}
