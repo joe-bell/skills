@@ -1,4 +1,4 @@
 ---
 type: regex
-pattern: '^[^\n]*[Ll]etterboxd username\?[^\n]*$'
+pattern: '^\s*What(?:[''’]s| is) your Letterboxd username\?\s*$'
 ---
