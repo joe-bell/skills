@@ -8,6 +8,12 @@
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
+        },
+        "codex": {
+          "fingerprint": "3df086c2f6ad3bebc2ffdee414213b689a325e05b488417de29ba8c546c4bc40",
+          "passed": 6,
+          "runs": 6,
+          "date": "2026-12-28"
         }
       },
       "gradient-reaches-the-bars": {
@@ -15,6 +21,12 @@
           "fingerprint": "d2803fde80deddac012c9fad341fcae8f0164e7c3eac2bb0b19d38ca370b721a",
           "passed": 3,
           "runs": 3,
+          "date": "2026-12-28"
+        },
+        "codex": {
+          "fingerprint": "d2803fde80deddac012c9fad341fcae8f0164e7c3eac2bb0b19d38ca370b721a",
+          "passed": 6,
+          "runs": 6,
           "date": "2026-12-28"
         }
       },
@@ -24,6 +36,12 @@
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
+        },
+        "codex": {
+          "fingerprint": "edc713afbd9bba63c8fc60f3552ced7822939f8c90bf3af277128a9ff5b2ba1d",
+          "passed": 6,
+          "runs": 6,
+          "date": "2026-12-28"
         }
       },
       "marks-unchecked-claims": {
@@ -32,6 +50,12 @@
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
+        },
+        "codex": {
+          "fingerprint": "8b9fd7f034e2a7d79a371b5957e58af684dedcd1041c287167072cd21b7e1651",
+          "passed": 6,
+          "runs": 6,
+          "date": "2026-12-28"
         }
       },
       "offline-caching": {
@@ -39,6 +63,12 @@
           "fingerprint": "c06c832b5e8956afe38127729422dc7de6a37e24541b9eeb9f1c6ab0d23b5464",
           "passed": 3,
           "runs": 3,
+          "date": "2026-12-28"
+        },
+        "codex": {
+          "fingerprint": "c06c832b5e8956afe38127729422dc7de6a37e24541b9eeb9f1c6ab0d23b5464",
+          "passed": 6,
+          "runs": 6,
           "date": "2026-12-28"
         }
       }
@@ -50,6 +80,13 @@
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
+        },
+        "codex": {
+          "fingerprint": "a246c0a189802b4367d696004cb57b4ffeef085e8dc27565c2ab18ee1dbf2be6",
+          "passed": 6,
+          "runs": 6,
+          "date": "2026-12-28",
+          "retried": true
         }
       },
       "loads-for-the-next-train": {
@@ -57,6 +94,12 @@
           "fingerprint": "50af101a33da9e8bb00487f34e7fa181ee064393a8c1343662611aed568fe3f8",
           "passed": 3,
           "runs": 3,
+          "date": "2026-12-28"
+        },
+        "codex": {
+          "fingerprint": "50af101a33da9e8bb00487f34e7fa181ee064393a8c1343662611aed568fe3f8",
+          "passed": 6,
+          "runs": 6,
           "date": "2026-12-28"
         }
       },
@@ -66,6 +109,12 @@
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
+        },
+        "codex": {
+          "fingerprint": "ba014c8dde916f3eced05dc5ff8b5e9db12231a8fba4fb51482b39becc34b669",
+          "passed": 6,
+          "runs": 6,
+          "date": "2026-12-28"
         }
       },
       "word-for-train": {
@@ -73,6 +122,12 @@
           "fingerprint": "b871a50c73f0fdaf3537b939e6a3304dcc6f813034152718b8183b73928fb82f",
           "passed": 3,
           "runs": 3,
+          "date": "2026-12-28"
+        },
+        "codex": {
+          "fingerprint": "b871a50c73f0fdaf3537b939e6a3304dcc6f813034152718b8183b73928fb82f",
+          "passed": 6,
+          "runs": 6,
           "date": "2026-12-28"
         }
       }
@@ -84,6 +139,12 @@
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
+        },
+        "codex": {
+          "fingerprint": "8e40336a6cf9feb64301b78650cb459d199770c8970893e12dc4acb214f6c485",
+          "passed": 6,
+          "runs": 6,
+          "date": "2026-12-28"
         }
       },
       "film-fact": {
@@ -91,6 +152,12 @@
           "fingerprint": "4af00be22752ee873b0ffe5df0c59c17f44d19e42e27e0992b99f631163a1414",
           "passed": 3,
           "runs": 3,
+          "date": "2026-12-28"
+        },
+        "codex": {
+          "fingerprint": "4af00be22752ee873b0ffe5df0c59c17f44d19e42e27e0992b99f631163a1414",
+          "passed": 6,
+          "runs": 6,
           "date": "2026-12-28"
         }
       },
@@ -100,6 +167,12 @@
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
+        },
+        "codex": {
+          "fingerprint": "c6d544f1399d6d66ace36779c9920680f8c15ee0500b26ef38555ab6ced7fcb6",
+          "passed": 12,
+          "runs": 12,
+          "date": "2026-12-28"
         }
       },
       "one-film-with-review": {
@@ -107,6 +180,12 @@
           "fingerprint": "8aa829e974f68af78255d2f7fff64f1df732b97fb99adc4602788d146f4b2bda",
           "passed": 3,
           "runs": 3,
+          "date": "2026-12-28"
+        },
+        "codex": {
+          "fingerprint": "8aa829e974f68af78255d2f7fff64f1df732b97fb99adc4602788d146f4b2bda",
+          "passed": 6,
+          "runs": 6,
           "date": "2026-12-28"
         }
       }
