@@ -80,7 +80,7 @@
     "letterboxd-diary": {
       "asks-for-username": {
         "claude": {
-          "fingerprint": "7fc856959ea9ce93a09336d3863ce35d5118dc9ff24be52fbc48147f7632a4ee",
+          "fingerprint": "8e40336a6cf9feb64301b78650cb459d199770c8970893e12dc4acb214f6c485",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
@@ -88,7 +88,7 @@
       },
       "film-fact": {
         "claude": {
-          "fingerprint": "2af6c33c956d17e95c1d2f2f33e54db913aa21a54dcf05bb0d24b1004d2eb400",
+          "fingerprint": "4af00be22752ee873b0ffe5df0c59c17f44d19e42e27e0992b99f631163a1414",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
@@ -96,7 +96,7 @@
       },
       "last-three-films": {
         "claude": {
-          "fingerprint": "c6f1de06d0733c3998b7cb97fb2b77c9d2d2677d8c27f838b4a31f1e64fce909",
+          "fingerprint": "c6d544f1399d6d66ace36779c9920680f8c15ee0500b26ef38555ab6ced7fcb6",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"
@@ -104,7 +104,7 @@
       },
       "one-film-with-review": {
         "claude": {
-          "fingerprint": "5f11b4ed5f7e69a0d9bf86d422a8b3b60cb994c41420acfb03f78e5f76337146",
+          "fingerprint": "8aa829e974f68af78255d2f7fff64f1df732b97fb99adc4602788d146f4b2bda",
           "passed": 3,
           "runs": 3,
           "date": "2026-12-28"

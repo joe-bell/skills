@@ -211,6 +211,11 @@ observed 2026-09-22.
 - `tmdb:movieId`, `<pubDate>`, `<guid>`, `<dc:creator>`
 - `<description>` — poster image plus review text or "Watched on …"
 
+A review is part of the default answer, so **always read `<guid>` and
+`<description>` along with the title, year, link and rating**. A script that
+pulls out only those four hides that a review exists. Section 6 says how to tell
+a review from a plain entry.
+
 Skip items without `letterboxd:filmTitle` (these are lists, not diary entries).
 
 ## 4. Selecting items
@@ -285,6 +290,8 @@ One bullet per film:
 
 ```
 - [Title](link) (Year) ★★★★
+- [Reviewed title](link) (Year) ★★★★
+  - Review text.
 ```
 
 - Only the title is linked; the year sits in plain parentheses after it.
