@@ -4,72 +4,72 @@
     "apple-web-app": {
       "dim-reaches-the-bars": {
         "claude": {
-          "fingerprint": "3df086c2f6ad3bebc2ffdee414213b689a325e05b488417de29ba8c546c4bc40",
+          "fingerprint": "407d265d7bba671598cba55b3cf0d5dfa43f769fcbd5dd4744ae4d80cb7ef558",
           "passed": 3,
           "runs": 3,
-          "date": "2026-12-28"
+          "date": "2026-12-31"
         },
         "codex": {
-          "fingerprint": "3df086c2f6ad3bebc2ffdee414213b689a325e05b488417de29ba8c546c4bc40",
-          "passed": 6,
-          "runs": 6,
-          "date": "2026-12-28"
+          "fingerprint": "407d265d7bba671598cba55b3cf0d5dfa43f769fcbd5dd4744ae4d80cb7ef558",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-31"
         }
       },
       "gradient-reaches-the-bars": {
         "claude": {
-          "fingerprint": "d2803fde80deddac012c9fad341fcae8f0164e7c3eac2bb0b19d38ca370b721a",
+          "fingerprint": "d0e325ffc342a4a369f5ee58e8b706bce90fc44eb02f4fd2f59b7dd42748bbd9",
           "passed": 3,
           "runs": 3,
-          "date": "2026-12-28"
+          "date": "2026-12-31"
         },
         "codex": {
-          "fingerprint": "d2803fde80deddac012c9fad341fcae8f0164e7c3eac2bb0b19d38ca370b721a",
-          "passed": 6,
-          "runs": 6,
-          "date": "2026-12-28"
+          "fingerprint": "d0e325ffc342a4a369f5ee58e8b706bce90fc44eb02f4fd2f59b7dd42748bbd9",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-31"
         }
       },
       "loads-for-a-home-screen-gap": {
         "claude": {
-          "fingerprint": "edc713afbd9bba63c8fc60f3552ced7822939f8c90bf3af277128a9ff5b2ba1d",
+          "fingerprint": "91dbd5d9c9328a80b5eb9b5135e9f2893e8d773e6389a049c8621cb16e90526d",
           "passed": 3,
           "runs": 3,
-          "date": "2026-12-28"
+          "date": "2026-12-31"
         },
         "codex": {
-          "fingerprint": "edc713afbd9bba63c8fc60f3552ced7822939f8c90bf3af277128a9ff5b2ba1d",
-          "passed": 6,
-          "runs": 6,
-          "date": "2026-12-28"
+          "fingerprint": "91dbd5d9c9328a80b5eb9b5135e9f2893e8d773e6389a049c8621cb16e90526d",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-31"
         }
       },
       "marks-unchecked-claims": {
         "claude": {
-          "fingerprint": "8b9fd7f034e2a7d79a371b5957e58af684dedcd1041c287167072cd21b7e1651",
+          "fingerprint": "0fe125e441b0778ce2fef91f6749770d49b00733dbea7b122dc6734d3d78537e",
           "passed": 3,
           "runs": 3,
-          "date": "2026-12-28"
+          "date": "2026-12-31"
         },
         "codex": {
-          "fingerprint": "8b9fd7f034e2a7d79a371b5957e58af684dedcd1041c287167072cd21b7e1651",
-          "passed": 6,
-          "runs": 6,
-          "date": "2026-12-28"
+          "fingerprint": "0fe125e441b0778ce2fef91f6749770d49b00733dbea7b122dc6734d3d78537e",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-31"
         }
       },
       "offline-caching": {
         "claude": {
-          "fingerprint": "c06c832b5e8956afe38127729422dc7de6a37e24541b9eeb9f1c6ab0d23b5464",
+          "fingerprint": "b3102544c95ecdf8d7d950c617e7316d6fbf06096a8ff6cc05f7c51e09ea9a2b",
           "passed": 3,
           "runs": 3,
-          "date": "2026-12-28"
+          "date": "2026-12-31"
         },
         "codex": {
-          "fingerprint": "c06c832b5e8956afe38127729422dc7de6a37e24541b9eeb9f1c6ab0d23b5464",
-          "passed": 6,
-          "runs": 6,
-          "date": "2026-12-28"
+          "fingerprint": "b3102544c95ecdf8d7d950c617e7316d6fbf06096a8ff6cc05f7c51e09ea9a2b",
+          "passed": 3,
+          "runs": 3,
+          "date": "2026-12-31"
         }
       }
     },
